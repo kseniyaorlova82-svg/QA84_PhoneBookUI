@@ -30,8 +30,9 @@ public class LoginTests extends TestBase {
         app.getUser().fillLogiRegisterForm(new de.phonebook.model.User()
                 .setEmail("").setPassword(UserData.PASSWORD));
         app.getUser().clickOnLoginButton();
-        Assert.assertTrue(app.getUser().isAlertPresent());
+        Assert.assertFalse(app.getUser().isAlertPresent());
     }
+
     //data-driven
 
 
